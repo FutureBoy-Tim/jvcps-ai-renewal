@@ -23,7 +23,7 @@
   line-height:1.6;
 }
 .jv-amb *,.jv-amb *::before,.jv-amb *::after{box-sizing:border-box}
-.jv-amb button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+.jv-amb :where(button){font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
 .jv-amb p{margin:0}
 .jv-amb img{max-width:100%;display:block}
 
@@ -202,6 +202,7 @@
   background:rgba(255,255,255,.9);border:1px solid rgba(26,25,24,.14);
   padding:7px 12px;border-radius:999px;white-space:nowrap;
   transition:border-color .25s,background .25s,color .25s;
+  line-height:1.4;
 }
 .jv-chip:hover{border-color:var(--jv-gold);color:#8a7350;background:#fff}
 .jv-chip.is-primary{background:var(--jv-gold);border-color:var(--jv-gold);color:#fff}
