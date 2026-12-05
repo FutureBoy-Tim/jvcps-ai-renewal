@@ -297,10 +297,11 @@
   font-size:11px;color:#4B453F;background:#fff;transition:border-color .25s;
 }
 .jv-toggle:hover{border-color:var(--jv-gold)}
-.jv-toggle .jv-tt{display:flex;align-items:center;gap:6px}
+.jv-toggle .jv-tt{display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-align:left;min-width:0}
 .jv-toggle .jv-tt code{
   font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:9.5px;
   background:rgba(184,155,114,.14);color:#8a7350;padding:1px 5px;border-radius:3px;letter-spacing:0;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;
 }
 .jv-toggle .jv-caret{transition:transform .3s}
 .jv-toggle.is-open .jv-caret{transform:rotate(180deg)}

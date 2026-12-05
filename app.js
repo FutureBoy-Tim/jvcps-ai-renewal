@@ -62,7 +62,9 @@
       var target = document.querySelector(id);
       if (!target) return;
       e.preventDefault();
-      var top = target.getBoundingClientRect().top + window.scrollY - 62;
+      var head = document.querySelector('.site-header');
+      var offset = (head ? head.getBoundingClientRect().height : 62) + 10;
+      var top = target.getBoundingClientRect().top + window.scrollY - offset;
       window.scrollTo({ top: top, behavior: 'smooth' });
     });
   });
