@@ -140,7 +140,6 @@
   scrollbar-width:thin;scrollbar-color:rgba(26,25,24,.18) transparent;
   display:flex;flex-direction:column;
 }
-.jv-body::before{content:"";display:block;flex:1 1 0;min-height:0}
 .jv-body::-webkit-scrollbar{width:6px}
 .jv-body::-webkit-scrollbar-thumb{background:rgba(26,25,24,.16);border-radius:4px}
 
