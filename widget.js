@@ -428,7 +428,7 @@
         return '<option value="' + v + '">' + v + '</option>';
       }).join('') + '</select>',
       '</div>',
-      '<label class="jv-consent"><input type="checkbox" id="jvAgree"><span>상담을 위한 개인정보(이름·연락처) 수집에 동의합니다. <a href="#visit">자세히</a></span></label>',
+      '<label class="jv-consent"><input type="checkbox" id="jvAgree"><span>상담을 위한 개인정보(이름·연락처) 수집에 동의합니다.</span></label>',
       '<button type="button" class="jv-submit">상담 접수하기</button>',
       '<p class="jv-form-note">제출 후 닥터 세린으로 전송될 데이터를 미리 볼 수 있습니다.</p>'
     ].join('');
