@@ -662,6 +662,12 @@ ul,ol{margin:0;padding:0;list-style:none}
   .hero-ava img{width:40px;height:40px}
 }
 
+@media (max-width:420px){
+  .hero .eyebrow{font-size:8.5px;letter-spacing:.1em;gap:8px}
+  .hero .eyebrow::before{width:14px}
+  .hero-role{font-size:9.5px}
+}
+
 @media (max-width:560px){
   .eyebrow{font-size:9.5px;letter-spacing:.16em;gap:9px}
   .eyebrow::before{width:18px}
