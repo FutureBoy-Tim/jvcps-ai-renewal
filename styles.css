@@ -599,6 +599,7 @@ ul,ol{margin:0;padding:0;list-style:none}
   .hero-actions .btn{height:52px;padding:0 22px;font-size:13.5px}
   .hero-actions .link-arrow{font-size:13px}
   .hero-figure{max-width:min(100%,calc(80vh - 268px));justify-self:end}
+  .hero-frame::after{inset:12px -8px -8px 12px}
   .hero-side{display:none}
   .hero-caption{padding:12px 2px 2px;gap:10px}
   .hero-name{font-size:15px}
