@@ -135,7 +135,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .nav-toggle span::after{top:6px}
 
 /* ---------- hero ---------- */
-.hero{position:relative;overflow:hidden;padding:64px 0 0}
+.hero{position:relative;overflow:hidden;padding:48px 0 0}
 .hero::before{
   content:"";position:absolute;inset:0;
   background:
@@ -204,7 +204,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .hero-figure{
   grid-area:figure;align-self:center;justify-self:end;
   position:relative;width:100%;
-  max-width:min(100%,clamp(320px,34vw,452px));
+  max-width:min(100%,clamp(320px,32vw,408px));
   margin:0;
 }
 .hero-frame{position:relative}
@@ -216,7 +216,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 }
 .hero-mat{
   position:relative;z-index:1;
-  padding:clamp(10px,1.15vw,16px);
+  padding:clamp(12px,1.25vw,17px);
   background:linear-gradient(158deg,#FDFAF4 0%,#F7F0E4 48%,#EFE3D1 100%);
   border:1px solid rgba(184,155,114,.45);
   box-shadow:
@@ -241,7 +241,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 }
 .hero-caption{
   display:flex;align-items:center;gap:12px;
-  margin:0;padding:14px 4px 4px;
+  margin:0;padding:13px 3px 2px;
 }
 .hero-ava{
   flex:none;display:block;padding:2px;border-radius:50%;
@@ -586,6 +586,8 @@ ul,ol{margin:0;padding:0;list-style:none}
     column-gap:clamp(26px,3.6vw,38px);
     padding-bottom:64px;
   }
+  .hero .eyebrow{font-size:9.5px;letter-spacing:.16em;white-space:nowrap;gap:9px;margin-bottom:22px}
+  .hero .eyebrow::before{width:18px}
   .hero h1{font-size:clamp(29px,4.2vw,44px)}
   .hero-sub{margin-top:22px;font-size:15.5px;line-height:1.85;max-width:none}
   .hero-actions{gap:18px;margin-top:28px}
