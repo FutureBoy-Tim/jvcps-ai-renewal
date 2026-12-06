@@ -643,13 +643,14 @@ ul,ol{margin:0;padding:0;list-style:none}
 }
 
  @media (max-width:720px){
-  /* single column: copy → portrait → credentials, portrait kept high in the flow */
+  /* single column: headline → portrait → copy → credentials, so the portrait sits high in the flow */
   .hero-grid{
     grid-template-columns:minmax(0,1fr);
-    grid-template-areas:"head" "body" "figure" "facts";
+    grid-template-areas:"head" "figure" "body" "facts";
     padding-bottom:48px;
   }
-  .hero-figure{margin-top:34px}
+  .hero-figure{margin-top:30px}
+  .hero-body{margin-top:32px}
   .hero-photo{aspect-ratio:5/6}
   .hero-caption{padding:14px 4px 3px;gap:12px}
   .hero-name{font-size:16px}
