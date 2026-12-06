@@ -38,7 +38,7 @@
 ├─ widget.css        # ★ 위젯 스타일 (.jv-amb 스코프로 격리)
 ├─ assets/
 │  ├─ hero-beauty-art.jpg        # 히어로 우측 아트워크 (샴페인 골드 뷰티 스터디)
-│  ├─ kim-yujeong-portrait.jpg   # 원장님 제공 사진 크롭 (히어로에서 내려옴)
+│  ├─ kim-yujeong-portrait.jpg   # 원장님 제공 사진 크롭 (히어로에는 미사용, 원장 섹션은 scene 사용)
 │  ├─ kim-yujeong-scene.jpg      # 원장 섹션 (올리지오 XM 런칭 현장)
 │  ├─ kim-yujeong-avatar.jpg     # 위젯/채널 아바타
 │  ├─ yt-*.jpg                   # 유튜브 실제 영상 썸네일 4종
