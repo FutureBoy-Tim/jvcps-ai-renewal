@@ -37,7 +37,8 @@
 ├─ widget.js         # ★ AI 앰배서더 위젯 (단독 모듈, Vanilla JS)
 ├─ widget.css        # ★ 위젯 스타일 (.jv-amb 스코프로 격리)
 ├─ assets/
-│  ├─ kim-yujeong-editorial.jpg   # 히어로 원장님 초상 (제공 사진 크롭·웜톤 보정, 520×693)
+│  ├─ hero-beauty-art.jpg        # 히어로 아트워크 (샴페인 골드 뷰티 일러스트 4:5 · 실사 아님)
+│  ├─ kim-yujeong-editorial.jpg   # 전 히어로 초상 (제공 사진 크롭·웜톤 보정, 520×693 — 미사용 · 보관)
 │  ├─ kim-yujeong-portrait.jpg   # 원본 크롭 (미사용 · 보관)
 │  ├─ kim-yujeong-scene.jpg      # 원장 섹션 (올리지오 XM 런칭 현장)
 │  ├─ kim-yujeong-avatar.jpg     # 위젯/채널 아바타
@@ -59,12 +60,12 @@
 
 ### 1-2-1. 히어로 레이아웃 (2026-12-06 갱신)
 
-- 구조: `.hero-grid` 그리드 4항목 — `.hero-head`(아이브로우·H1) / `.hero-figure`(원장님 초상 프레임) / `.hero-body`(카피·CTA) / `.hero-facts`(약력 3항목).
+- 구조: `.hero-grid` 그리드 4항목 — `.hero-head`(아이브로우·H1) / `.hero-figure`(아트워크 프레임) / `.hero-body`(카피·CTA) / `.hero-facts`(약력 3항목).
 - 데스크톱·태블릿(721px 이상)은 2컬럼(`head`·`body`·`facts` 왼쪽 / `figure` 오른쪽 세로 전체). 720px 이하만 1컬럼이며 순서는 **head → figure → body → facts**.
-- 초상 프레임: `.hero-mat`(아이보리~샴페인 그라데이션 매트, 1px 골드 테두리 + 안쪽 헤어라인) 안에 `.hero-photo`(4:5, 모바일 5:6)와 `.hero-caption`(아바타·이름·직함·`청담의사누나 · 유튜브 98편`). 뒤에 `.hero-frame::after` 골드 오프셋 선과 라디얼 글로우.
+- 아트워크 프레임: `.hero-mat`(아이보리~샴페인 그라데이션 매트, 1px 골드 테두리 + 안쪽 헤어라인) 안에 `.hero-photo.hero-photo--art`(4:5, 모바일 5:6)와 `.hero-caption`(골드 헤어라인 + `Jouvence · Beauty Study` + `빛과 선으로 그린, 얼굴의 균형`). 뒤에 `.hero-frame::after` 골드 오프셋 선과 라디얼 글로우.
 - `.hero-figure`의 `max-width`는 `80vh - 268px` 기준 — 768px 높이 노트북에서도 하단 캡션이 첫 화면에 들어오고 플로팅 위젯(런처 64px)과 겹치지 않게 하기 위함. 고정 px로 바꾸면 1024×768·1280×800에서 캡션이 잘린다.
 - 1080px 이하에서 `.hero-facts`는 가로 바 대신 세로 약력 리스트가 된다(왼쪽 컬럼 유지 → 우측 하단 위젯과 겹치지 않음).
-- 사진은 실제 원장님 사진을 자르고 웜톤만 보정한 것. 얼굴 대체·생성 금지.
+- 히어로 비주얼은 **실사 사진이 아니라 생성형 아트워크**다(2026-12-06 형진 님 지시: "이미지는 실사가 아니라 고급스런 다른 스타일 … 고급·뷰티·미인 컨셉"). 원장님 실사는 원장 섹션(`kim-yujeong-scene.jpg`)과 위젯·채널 아바타(`kim-yujeong-avatar.jpg`)에만 쓴다. 아트워크는 쥬벤스 팔레트(아이보리·샴페인 골드)에 맞춘 것이며, 환자·시술 결과 이미지로 오인되지 않도록 캡션을 "Beauty Study" 아트워크 라벨로 표기한다.
 
 ### 1-3. 위젯 붙이는 방법 (기존 홈페이지에도 그대로 적용 가능)
 
