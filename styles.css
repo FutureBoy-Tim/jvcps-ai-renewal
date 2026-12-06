@@ -214,6 +214,11 @@ ul,ol{margin:0;padding:0;list-style:none}
   background:radial-gradient(closest-side at 58% 44%, rgba(198,170,131,.3), rgba(198,170,131,0) 74%);
   pointer-events:none;
 }
+.hero-frame::after{
+  content:"";position:absolute;z-index:0;pointer-events:none;
+  inset:16px -15px -15px 16px;
+  border:1px solid rgba(184,155,114,.42);
+}
 .hero-mat{
   position:relative;z-index:1;
   padding:clamp(12px,1.25vw,17px);
