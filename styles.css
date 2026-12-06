@@ -204,7 +204,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .hero-figure{
   grid-area:figure;align-self:center;justify-self:end;
   position:relative;width:100%;
-  max-width:min(100%,clamp(320px,32vw,408px));
+  max-width:min(100%,clamp(300px,calc(80vh - 268px),408px));
   margin:0;
 }
 .hero-frame{position:relative}
@@ -593,7 +593,7 @@ ul,ol{margin:0;padding:0;list-style:none}
   .hero-actions{gap:18px;margin-top:28px}
   .hero-actions .btn{height:52px;padding:0 22px;font-size:13.5px}
   .hero-actions .link-arrow{font-size:13px}
-  .hero-figure{max-width:none;justify-self:stretch}
+  .hero-figure{max-width:min(100%,calc(80vh - 268px));justify-self:end}
   .hero-side{display:none}
   .hero-caption{padding:12px 2px 2px;gap:10px}
   .hero-name{font-size:15px}
@@ -649,7 +649,7 @@ ul,ol{margin:0;padding:0;list-style:none}
     grid-template-areas:"head" "figure" "body" "facts";
     padding-bottom:48px;
   }
-  .hero-figure{margin-top:30px}
+  .hero-figure{margin-top:30px;max-width:none;justify-self:stretch}
   .hero-body{margin-top:32px}
   .hero-photo{aspect-ratio:5/6}
   .hero-caption{padding:14px 4px 3px;gap:12px}
